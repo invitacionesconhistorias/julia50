@@ -4,10 +4,10 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Mis 50 años · Julia</title>
-<meta name="description" content="Con todo mi cariño te invito a celebrar mis 50 años. Viernes 18 de diciembre de 2026 · 21:00 h · Local El Paraíso.">
+<meta name="description" content="Con todo mi cariño te invito a celebrar mis 50 años. Viernes 18 de diciembre de 2026 · 20:30 h · Local El Paraíso.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Mis 50 años · Julia">
-<meta property="og:description" content="Viernes 18 de diciembre de 2026 · 21:00 h · Local El Paraíso. Toca para abrir tu invitación.">
+<meta property="og:description" content="Viernes 18 de diciembre de 2026 · 20:30 h · Local El Paraíso. Toca para abrir tu invitación.">
 <meta property="og:image" content="https://invitacionesconhistorias.github.io/julia50/preview.jpg">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
@@ -279,7 +279,7 @@ body.open .swo{opacity:1}
         <h1 class="nm hin">Julia</h1>
         <div class="rule hin"></div>
         <p class="dt hin">Viernes, 18 de diciembre de 2026</p>
-        <p class="pl hin">21:00 h · Local El Paraíso</p>
+        <p class="pl hin">20:30 h · Local El Paraíso</p>
       </div>
       <p class="swo cap"><span>DESLIZA ↓</span></p>
       <p class="sorp hin">Una noche sorpresa para celebrar<br>los 50 años de Julia,<br>de parte de su esposo e hijos</p>
@@ -324,9 +324,9 @@ body.open .swo{opacity:1}
     <div class="ornimg t"></div>
     <h2 class="ttl rv">El día</h2>
     <div class="tl">
-      <div class="ti rv"><span class="h">21:00</span><div><div class="w">Recepción y bienvenida</div><div class="d">Te recibo con mucho cariño</div></div></div>
-      <div class="ti rv"><span class="h">22:00</span><div><div class="w">Inicio de ceremonia</div><div class="d">Un momento especial para agradecer</div></div></div>
-      <div class="ti rv"><span class="h">23:00</span><div><div class="w">Cena y celebración</div><div class="d">A disfrutar y bailar juntos</div></div></div>
+      <div class="ti rv"><span class="h">20:30</span><div><div class="w">Bienvenida</div><div class="d">Te recibo con mucho cariño</div></div></div>
+      <div class="ti rv"><span class="h">21:30</span><div><div class="w">Ceremonia</div><div class="d">Un momento especial para agradecer</div></div></div>
+      <div class="ti rv"><span class="h">22:30</span><div><div class="w">Inicio de la celebración</div><div class="d">A disfrutar y bailar juntos</div></div></div>
     </div>
     <div class="ornimg b"></div>
   </section>
@@ -467,7 +467,7 @@ function retryOnTouch(){if(opened&&!playing&&!musicFailed&&ready)startMusic();}
 function clearRetry(){['touchend','click','keydown'].forEach(ev=>document.removeEventListener(ev,retryOnTouch));}
 
 /* ===== CONTEO (hora de Perú) ===== */
-const target=new Date('2026-12-18T21:00:00-05:00').getTime();
+const target=new Date('2026-12-18T20:30:00-05:00').getTime();
 function tick(){let dd=Math.max(0,target-Date.now());const s=(id,v)=>$(id).textContent=v;
   s('cd-d',Math.floor(dd/864e5));s('cd-h',String(Math.floor(dd%864e5/36e5)).padStart(2,'0'));s('cd-m',String(Math.floor(dd%36e5/6e4)).padStart(2,'0'));s('cd-s',String(Math.floor(dd%6e4/1e3)).padStart(2,'0'));}
 setInterval(tick,1000);tick();
@@ -475,7 +475,7 @@ setInterval(tick,1000);tick();
 function addToCalendar(){
   const ics=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Invitaciones con Historias//ES',
     'BEGIN:VEVENT','UID:julia50@invitacionesconhistorias','DTSTAMP:20261130T000000Z','SUMMARY:50 años de Julia',
-    'DTSTART:20261219T020000Z','DTEND:20261219T080000Z','LOCATION:Local El Paraíso','DESCRIPTION:Elegancia formal. El verde olivo está reservado para la cumpleañera.','END:VEVENT','END:VCALENDAR'].join('\r\n');
+    'DTSTART:20261219T013000Z','DTEND:20261219T080000Z','LOCATION:Local El Paraíso','DESCRIPTION:Elegancia formal. El verde olivo está reservado para la cumpleañera.','END:VEVENT','END:VCALENDAR'].join('\r\n');
   const url=URL.createObjectURL(new Blob([ics],{type:'text/calendar;charset=utf-8'}));
   const a=document.createElement('a');a.href=url;a.download='50-anos-Julia.ics';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);}
 
